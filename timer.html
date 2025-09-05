@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Reflex Timer</title>
+  <link rel="stylesheet" href="timer.css">
+</head>
+<body>
+  <header>
+    <h1>⚡ Reflex Tester ⚡</h1>
+    <nav>
+      <a href="index.html">BLAT</a>
+      <a href="timer.html" class="active">TIMER</a>
+    </nav>
+  </header>
+
+  <section id="reflex">
+    <h2>Testez vos réflexes</h2>
+    <div id="reflexBox">
+      <button id="startReflex">START</button>
+      <button id="resetReflex">RESET</button>
+    </div>
+    <p id="reflexResult">Temps : 0 ms</p>
+
+    <!-- Tableau des résultats -->
+    <h3>Historique</h3>
+    <table id="resultTable">
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Temps (ms)</th>
+        </tr>
+      </thead>
+      <tbody id="resultsBody"></tbody>
+    </table>
+    <button id="clearResults">Effacer l’historique</button>
+  </section>
+
+  <script src="timer.js"></script>
+</body>
+</html>

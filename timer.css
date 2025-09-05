@@ -1,0 +1,127 @@
+@import url('https://fonts.googleapis.com/css2?family=Russo+One&display=swap');
+
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%);
+  font-family: 'Russo One', sans-serif;
+  color: white;
+}
+
+/* header */
+header {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  text-align: center;
+  background: rgba(0,0,0,0.7);
+  border-bottom: 3px solid gold;
+  box-shadow: 0 0 20px rgba(255,0,0,0.6);
+  z-index: 10;
+  padding-bottom: 10px;
+}
+header h1 {
+  margin: 10px;
+  font-size: 2.5rem;
+  color: gold;
+  text-shadow: 0 0 15px red;
+}
+header nav {
+  margin-top: 5px;
+}
+header nav a {
+  margin: 0 15px;
+  font-size: 1.2rem;
+  color: white;
+  text-decoration: none;
+  padding: 5px 15px;
+  border: 2px solid gold;
+  border-radius: 10px;
+  transition: 0.2s;
+}
+header nav a:hover {
+  background: red;
+}
+header nav a.active {
+  background: gold;
+  color: black;
+}
+
+/* reflex tester */
+#reflex {
+  margin-top: 200px;
+  text-align: center;
+  background: rgba(20,20,20,0.9);
+  padding: 20px;
+  border: 3px solid red;
+  border-radius: 15px;
+  width: 60%;
+  box-shadow: 0 0 20px rgba(255,0,0,0.7);
+}
+
+#reflex h2 {
+  color: gold;
+  text-shadow: 0 0 10px red;
+  margin-bottom: 15px;
+}
+
+#reflexBox {
+  margin: 20px 0;
+}
+
+#startReflex, #resetReflex {
+  background: #222;
+  border: 3px solid gold;
+  color: white;
+  font-size: 1.5rem;
+  padding: 15px 40px;
+  border-radius: 10px;
+  margin: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+#startReflex:hover { background: green; }
+#resetReflex:hover { background: darkred; }
+
+#reflexResult {
+  font-size: 1.4rem;
+  margin-top: 10px;
+}
+
+
+/* tableau résultats */
+#resultTable {
+  margin: 20px auto;
+  border-collapse: collapse;
+  width: 60%;
+  background: rgba(0,0,0,0.7);
+  color: white;
+  border: 2px solid gold;
+}
+#resultTable th, #resultTable td {
+  border: 1px solid gold;
+  padding: 10px;
+  text-align: center;
+}
+#resultTable th {
+  background: red;
+}
+#resultTable tr:nth-child(even) {
+  background: rgba(255,255,255,0.05);
+}
+
+#clearResults {
+  margin-top: 15px;
+  padding: 8px 20px;
+  background: darkred;
+  border: 2px solid gold;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+#clearResults:hover {
+  background: red;
+}

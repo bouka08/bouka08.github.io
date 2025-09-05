@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Blat Casino</title>
+  <!-- chemin vers le style du casino -->
+  <link rel="stylesheet" href="blat.css">
+</head>
+<body>
+  <header>
+    <h1>🎰 GAMBLING CS 🎰</h1>
+    <nav>
+      <a href="blat.html" class="active">BLAT</a>
+      <a href="timer.html">TIMER</a>
+    </nav>
+  </header>
+
+  <div id="casino">
+    <div id="roulette">
+      <div id="pointer"></div>
+      <div id="items"></div>
+    </div>
+    <div id="result"></div>
+  </div>
+
+  <button id="blatButton"><span>BLAT</span></button>
+  <!-- chemin vers ton son -->
+  <audio id="blatSound" src="blat.mp3"></audio>
+
+  <div id="overlay" class="hidden">
+    <div class="popup">
+      <h2>🎉 Gagné ! 🎉</h2>
+      <div id="wonItem"></div>
+      <button id="closeOverlay">Fermer</button>
+    </div>
+  </div>
+
+  <!-- chemin vers le script du casino -->
+  <script src="blat.js"></script>
+</body>
+</html>
